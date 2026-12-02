@@ -1,4 +1,4 @@
-const CACHE_NAME = 'seta-5s-v2';
+const CACHE_NAME = 'seta-5s-v3';
 const APP_SHELL = [
   './',
   './index.html',

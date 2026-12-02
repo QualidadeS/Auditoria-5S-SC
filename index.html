@@ -54,7 +54,8 @@
         .radio-wrapper input { width: 18px; height: 18px; flex-shrink: 0; margin: 0; }
         .radio-label { font-weight: 600; font-size: 14px; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
         
-        .photo-btn { background: var(--primary); color: white; padding: 8px 15px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer; display: inline-block; margin-top: 10px; }
+        .photo-actions { display: flex; flex-wrap: wrap; gap: 0 8px; }
+        .photo-btn { border: 0; background: var(--primary); color: white; padding: 8px 15px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer; display: inline-block; margin-top: 10px; }
         .photo-preview { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
         .photo-item { position: relative; width: 60px; height: 60px; border-radius: 6px; overflow: hidden; border: 1px solid #ddd; }
         .photo-item img { width: 100%; height: 100%; object-fit: cover; }
@@ -307,7 +308,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="12"><input type="radio" name="1.1" value="3" onchange="calcularScore('utilizacao')" data-manus_clickable="true" data-manus_click_id="13"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="1.1" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="14">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="15">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '1.1')"><div class="photo-preview" id="preview-1.1"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '1.1')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '1.1')">
+                        </div><div class="photo-preview" id="preview-1.1"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">1.2. Os avisos e informações expostos estão atualizados?</div>
@@ -319,7 +325,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="22"><input type="radio" name="1.2" value="3" onchange="calcularScore('utilizacao')" data-manus_clickable="true" data-manus_click_id="23"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="1.2" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="24">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="25">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '1.2')"><div class="photo-preview" id="preview-1.2"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '1.2')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '1.2')">
+                        </div><div class="photo-preview" id="preview-1.2"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">1.3. Existe desperdício de água, energia etc?</div>
@@ -331,7 +342,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="32"><input type="radio" name="1.3" value="3" onchange="calcularScore('utilizacao')" data-manus_clickable="true" data-manus_click_id="33"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="1.3" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="34">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="35">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '1.3')"><div class="photo-preview" id="preview-1.3"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '1.3')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '1.3')">
+                        </div><div class="photo-preview" id="preview-1.3"></div></div>
                     </div></div><div class="senso-card"><div class="senso-header"><span class="senso-title">2. SEITON - SENSO DE ORDENAÇÃO</span><span class="senso-score" id="score-ordenacao">0%</span></div>
                     <div class="item">
                         <div class="item-label">2.1. Existem Identificações e Sinalizações adequada no setor?</div>
@@ -343,7 +359,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="42"><input type="radio" name="2.1" value="3" onchange="calcularScore('ordenacao')" data-manus_clickable="true" data-manus_click_id="43"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="2.1" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="44">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="45">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.1')"><div class="photo-preview" id="preview-2.1"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.1')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '2.1')">
+                        </div><div class="photo-preview" id="preview-2.1"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">2.2. Os corredores e áreas de circulação estão desobstruídos?</div>
@@ -355,7 +376,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="52"><input type="radio" name="2.2" value="3" onchange="calcularScore('ordenacao')" data-manus_clickable="true" data-manus_click_id="53"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="2.2" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="54">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="55">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.2')"><div class="photo-preview" id="preview-2.2"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.2')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '2.2')">
+                        </div><div class="photo-preview" id="preview-2.2"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">2.3. Estão Definidos e são Adequados os locais para a guarda de recursos?</div>
@@ -367,7 +393,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="62"><input type="radio" name="2.3" value="3" onchange="calcularScore('ordenacao')" data-manus_clickable="true" data-manus_click_id="63"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="2.3" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="64">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="65">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.3')"><div class="photo-preview" id="preview-2.3"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.3')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '2.3')">
+                        </div><div class="photo-preview" id="preview-2.3"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">2.4. Os objetos e ferramentas estão localizados em local apropriado?</div>
@@ -379,7 +410,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="72"><input type="radio" name="2.4" value="3" onchange="calcularScore('ordenacao')" data-manus_clickable="true" data-manus_click_id="73"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="2.4" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="74">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="75">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.4')"><div class="photo-preview" id="preview-2.4"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '2.4')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '2.4')">
+                        </div><div class="photo-preview" id="preview-2.4"></div></div>
                     </div></div><div class="senso-card"><div class="senso-header"><span class="senso-title">3. SEISO - SENSO DE LIMPEZA</span><span class="senso-score" id="score-limpeza">0%</span></div>
                     <div class="item">
                         <div class="item-label">3.1. Qual o nível de limpeza no local de trabalho?</div>
@@ -391,7 +427,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="82"><input type="radio" name="3.1" value="3" onchange="calcularScore('limpeza')" data-manus_clickable="true" data-manus_click_id="83"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="3.1" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="84">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="85">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '3.1')"><div class="photo-preview" id="preview-3.1"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '3.1')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '3.1')">
+                        </div><div class="photo-preview" id="preview-3.1"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">3.2. Qual o estado de conservação das Máquinas, instalações e Recursos?</div>
@@ -403,7 +444,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="92"><input type="radio" name="3.2" value="3" onchange="calcularScore('limpeza')" data-manus_clickable="true" data-manus_click_id="93"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="3.2" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="94">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="95">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '3.2')"><div class="photo-preview" id="preview-3.2"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '3.2')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '3.2')">
+                        </div><div class="photo-preview" id="preview-3.2"></div></div>
                     </div></div><div class="senso-card"><div class="senso-header"><span class="senso-title">4. SEIKETSU - SENSO DE PADRONIZAÇÃO</span><span class="senso-score" id="score-padronizacao">0%</span></div>
                     <div class="item">
                         <div class="item-label">4.1. Qual o nível de organização e asseio dos funcionários?</div>
@@ -415,7 +461,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="102"><input type="radio" name="4.1" value="3" onchange="calcularScore('padronizacao')" data-manus_clickable="true" data-manus_click_id="103"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="4.1" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="104">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="105">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '4.1')"><div class="photo-preview" id="preview-4.1"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '4.1')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '4.1')">
+                        </div><div class="photo-preview" id="preview-4.1"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">4.2. As condições de Higiene e Segurança são mantidas?</div>
@@ -427,7 +478,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="112"><input type="radio" name="4.2" value="3" onchange="calcularScore('padronizacao')" data-manus_clickable="true" data-manus_click_id="113"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="4.2" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="114">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="115">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '4.2')"><div class="photo-preview" id="preview-4.2"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '4.2')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '4.2')">
+                        </div><div class="photo-preview" id="preview-4.2"></div></div>
                     </div></div><div class="senso-card"><div class="senso-header"><span class="senso-title">5. SHITSUKE - SENSO DE AUTO DISCIPLINA</span><span class="senso-score" id="score-auto">0%</span></div>
                     <div class="item">
                         <div class="item-label">5.1. O lixo é descartado de forma correta?</div>
@@ -439,7 +495,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="122"><input type="radio" name="5.1" value="3" onchange="calcularScore('auto')" data-manus_clickable="true" data-manus_click_id="123"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="5.1" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="124">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="125">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.1')"><div class="photo-preview" id="preview-5.1"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.1')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '5.1')">
+                        </div><div class="photo-preview" id="preview-5.1"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">5.3. Informações e indicadores atualizados?</div>
@@ -451,7 +512,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="132"><input type="radio" name="5.3" value="3" onchange="calcularScore('auto')" data-manus_clickable="true" data-manus_click_id="133"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="5.3" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="134">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="135">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.3')"><div class="photo-preview" id="preview-5.3"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.3')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '5.3')">
+                        </div><div class="photo-preview" id="preview-5.3"></div></div>
                     </div>
                     <div class="item">
                         <div class="item-label">5.4. Tratativa de problemas anteriores?</div>
@@ -463,7 +529,12 @@
                             <label class="radio-wrapper" data-manus_clickable="true" data-manus_click_id="142"><input type="radio" name="5.4" value="3" onchange="calcularScore('auto')" data-manus_clickable="true" data-manus_click_id="143"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="5.4" placeholder="Observação..." data-manus_clickable="true" data-manus_click_id="144">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="145">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.4')"><div class="photo-preview" id="preview-5.4"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.4')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '5.4')">
+                        </div><div class="photo-preview" id="preview-5.4"></div></div>
                     </div>
                     <div class="item" id="item-5.5" style="border-left: 4px solid #2563eb; background: #f8fbff;">
                         <div class="item-label">5.5. As ROs do setor são apresentadas dentro do prazo?</div>
@@ -494,7 +565,12 @@
                             </div>
                         </div>
                         <textarea id="resposta-5.2" placeholder="Resposta do colaborador..." style="min-height: 60px; margin-bottom: 10px;" data-manus_clickable="true" data-manus_click_id="156"></textarea>
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()" data-manus_clickable="true" data-manus_click_id="157">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.2')"><div class="photo-preview" id="preview-5.2"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.2')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '5.2')">
+                        </div><div class="photo-preview" id="preview-5.2"></div></div>
                     </div></div></div>
 
         <!-- Ações Pendentes Movidas para o Final -->
@@ -933,7 +1009,12 @@
                             <label class="radio-wrapper"><input type="radio" name="${it.cod}" value="3" onchange="calcularScore('${senso.id}')"><div class="radio-label">⭐ Excelente</div></label>
                         </div>
                         <input type="text" class="obs-input" data-cod="${it.cod}" placeholder="Observação...">
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '${it.cod}')"><div class="photo-preview" id="preview-${it.cod}"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '${it.cod}')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '${it.cod}')">
+                        </div><div class="photo-preview" id="preview-${it.cod}"></div></div>
                     </div>`;
                 });
                 if(senso.id === 'auto') {
@@ -957,7 +1038,12 @@
                             </div>
                         </div>
                         <textarea id="resposta-5.2" placeholder="Resposta do colaborador..." style="min-height: 60px; margin-bottom: 10px;"></textarea>
-                        <div class="photo-section"><label class="photo-btn" onclick="this.nextElementSibling.click()">📸 FOTO</label><input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.2')"><div class="photo-preview" id="preview-5.2"></div></div>
+                        <div class="photo-section"><div class="photo-actions">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">📸 Tirar foto</button>
+                            <input type="file" accept="image/*" capture="environment" style="display:none" onchange="addPhoto(this, '5.2')">
+                            <button type="button" class="photo-btn" onclick="this.nextElementSibling.click()">Anexar da galeria</button>
+                            <input type="file" accept="image/*" style="display:none" onchange="addPhoto(this, '5.2')">
+                        </div><div class="photo-preview" id="preview-5.2"></div></div>
                     </div>`;
                 }
                 html += `</div>`;
@@ -1009,9 +1095,14 @@
 
         async function addPhoto(input, cod) {
             if(input.files[0]) {
+                const file = input.files[0];
+                input.value = '';
+                const showPhotoError = () => alert('Não foi possível abrir a foto. Tente outra imagem, como JPG ou PNG.');
                 const reader = new FileReader();
+                reader.onerror = showPhotoError;
                 reader.onload = function(e) {
                     const img = new Image();
+                    img.onerror = showPhotoError;
                     img.onload = function() {
                         const canvas = document.createElement('canvas');
                         const MAX_WIDTH = 600; const scaleSize = MAX_WIDTH / img.width;
@@ -1025,7 +1116,7 @@
                     };
                     img.src = e.target.result;
                 };
-                reader.readAsDataURL(input.files[0]);
+                reader.readAsDataURL(file);
             }
         }
     </script>
